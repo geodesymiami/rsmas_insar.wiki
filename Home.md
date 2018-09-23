@@ -1,0 +1,26 @@
+**Priority 1:**
+- Fixing bugs with run_operations when they come up
+	- Download (Josh)
+	- ISCE: May go away with latest version of ISCE (Falk/Sara)
+- Migrate to latest version of ISCE (Falk)
+
+**Priority 2:**
+- Parallelization of Pysar (Josh?)
+- Squeesar code for Sara (Lily)
+- Establish Coding Standards (best practices, GitHub organization, code reviews, documentation,
+  splitting of code into modules) (David)
+
+**Priority 3:**
+- Replace createBatch.pl by createBatch.py (supporting LSF, PBS and later SLURM))(Josh)
+- conda install of PySAR (Lily)
+- get code to run in Korea (PBS) and on Wrangler (SLURM) (Josh and Falk)
+- proper documentation of run_operations.py (finalize logging and parsing of log files, processing times)
+- investigate/use wrangler for data products (GEOTIFFS/HDF5) (Kawan)
+- Use components of process_sentinel.py to create process_rsmas.py structure (modularize scripts) (Sara)
+
+**Priority 4:**
+- Optional use of parallel queue on Pegasus plus (modify ceateBatch.py) to avoid sharing of node with others 
+  (using general queue someone else’s to high memory usage my kill the program
+- Make S1* files compatible with QGIS (Kawan?)
+- Get code to work on AWS (who?)
+- `conda install` of ISCE (maybe?)
