@@ -31,7 +31,8 @@
 **Others:**
 - compile old code using Conda-installed libs
 - dockerize everything
-- Google-Earth time-series file from pysar
-See Yunjun's ideas at:
+- Google-Earth time-series file from pysar.
+
+Also See Yunjun's ideas at:
 https://sites.google.com/site/rsmasgeodesywiki/people/joshua-zahner
 
