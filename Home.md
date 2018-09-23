@@ -14,13 +14,24 @@
 - Replace createBatch.pl by createBatch.py (supporting LSF, PBS and later SLURM))(Josh)
 - conda install of PySAR (Lily)
 - get code to run in Korea (PBS) and on Wrangler (SLURM) (Josh and Falk)
-- proper documentation of run_operations.py (finalize logging and parsing of log files, processing times)
+- proper documentation of run_operations.py (finalize logging and parsing of log files, processing times) (Josh)
 - investigate/use wrangler for data products (GEOTIFFS/HDF5) (Kawan)
 - Use components of process_sentinel.py to create process_rsmas.py structure (modularize scripts) (Sara)
 
 **Priority 4:**
+- add generate_template to process_sentinel
 - Optional use of parallel queue on Pegasus plus (modify ceateBatch.py) to avoid sharing of node with others 
   (using general queue someone else’s to high memory usage my kill the program
 - Make S1* files compatible with QGIS (Kawan?)
 - Get code to work on AWS (who?)
 - `conda install` of ISCE (maybe?)
+- move run_operations to virtual machine
+- proper emailing of results:  start with email_insarmaps_results) (use python mail module?) 
+
+**Others:**
+- compile old code using Conda-installed libs
+- dockerize everything
+- Google-Earth time-series file from pysar
+See Yunjun's ideas at:
+https://sites.google.com/site/rsmasgeodesywiki/people/joshua-zahner
+
