@@ -36,3 +36,21 @@
 Also See Yunjun's ideas at:
 https://sites.google.com/site/rsmasgeodesywiki/people/joshua-zahner
 
+
+
+**Next version of process_rsmas.py**
+
+run_1_download
+ssara_rsmas.py $TEMPLATE/AgungSenDT32.template |& tee >! out_ssara.log
+dem_rsmas.py $TEMPLATE/AgungSenDT32.template   | >!out_dem_rsmas.log
+
+run_2_process
+stackSentinel.py $TEMPLATE/AgungSenDT32.template    (create_stack_sentinel_run_files)
+
+run_3_pysar
+pysarApp.py $TEMPLATE/AgungSenDT32.template
+
+run_4_insarmaps
+ingest_insarmap.py $TEMPLATE/AgungSenDT32.template
+
+
