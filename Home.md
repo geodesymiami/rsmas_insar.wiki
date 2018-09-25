@@ -47,7 +47,7 @@ dem_rsmas.py $TEMPLATE/AgungSenDT32.template   | >!out_dem_rsmas.log
 
 run_2_process
 
-stackSentinel.py $TEMPLATE/AgungSenDT32.template    (create_stack_sentinel_run_files)
+sentinelStack_rsmas.py $TEMPLATE/AgungSenDT32.template    (create_stack_sentinel_run_files)
 
 run_3_pysar
 
