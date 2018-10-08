@@ -41,6 +41,7 @@ https://sites.google.com/site/rsmasgeodesywiki/people/joshua-zahner
 # **Next version of process_rsmas.py**
 
 **generate_rsmas_run_files.py**
+
 run_1_download
 
 ssara_rsmas.py $TEMPLATE/AgungSenDT32.template |& tee >! out_ssara.log
