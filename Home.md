@@ -1,7 +1,11 @@
 _**Priority 1:**_
+
 _- Fixing bugs with run_operations when they come up_
+
 	_- Download (Josh)_
+
 	_- ISCE: May go away with latest version of ISCE (Falk/Sara)_
+
 _- Migrate to latest version of ISCE (Falk)_
 
 **Priority 2:**
