@@ -1,8 +1,8 @@
-**Priority 1:**
-- Fixing bugs with run_operations when they come up
-	- Download (Josh)
-	- ISCE: May go away with latest version of ISCE (Falk/Sara)
-- Migrate to latest version of ISCE (Falk)
+_**Priority 1:**_
+_- Fixing bugs with run_operations when they come up_
+	_- Download (Josh)_
+	_- ISCE: May go away with latest version of ISCE (Falk/Sara)_
+_- Migrate to latest version of ISCE (Falk)_
 
 **Priority 2:**
 - Parallelization of Pysar (Josh?)
