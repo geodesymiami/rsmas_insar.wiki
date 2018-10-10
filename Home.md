@@ -74,13 +74,13 @@ for item in run_file_list:
 
   process_rsmas.py  DIR/TEMPLATEFILE [options] [--bsub]
 
-  --startmakerun       skips data downloading using SSARA
+  [--startmakerun]       skips data downloading using SSARA
 
-  --startprocess       skips data downloading and making run files
+  [--startprocess]       skips data downloading and making run files
 
-  --startpysar         skips InSAR processing (needs a 'merged' directory)
+  [--startpysar]         skips InSAR processing (needs a 'merged' directory)
 
-  --startinsarmaps     skips pysar  processing (needs a PYSAR directory)
+  [--startinsarmaps]     skips pysar  processing (needs a PYSAR directory)
 
   --startjobstats      skips insarmaps processing (summarizes job statistics)
 
