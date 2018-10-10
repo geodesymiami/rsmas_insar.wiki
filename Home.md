@@ -68,7 +68,7 @@ for item in run_file_list:
             createBatch.pl  
 
 
-**######### Sara:  It has been accomplished with following options:
+**# Sara:  It has been accomplished with following options:
 example:
   process_rsmas.py  DIR/TEMPLATEFILE [options] [--bsub]
 
@@ -96,11 +96,14 @@ example:
 
 
   --insarmaps          append after other options to upload to insarmaps.miami.edu
+
   --bsub               submits job using bsub (and send email when done)
+
   --nomail             suppress emailing imagefiles of results (default is emailing)
+
   --restart            removes project directory before starting download
 
-**# You can separately run processing step and execute run files by:
+**### You can separately run processing step and execute run files by:
     "execute_rsmas_run_files.py templatefile starting_run stopping_run"
     Example for running run 1 2o 4:
     execute_rsmas_run_files.py $TE/template 1 4
