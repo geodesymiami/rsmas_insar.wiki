@@ -74,36 +74,36 @@ for item in run_file_list:
 
   process_rsmas.py  DIR/TEMPLATEFILE [options] [--bsub]
 
-  [--startmakerun]       skips data downloading using SSARA
+  [--startmakerun]       # skips data downloading using SSARA
 
-  [--startprocess]       skips data downloading and making run files
+  [--startprocess]       # skips data downloading and making run files
 
-  [--startpysar]         skips InSAR processing (needs a 'merged' directory)
+  [--startpysar]         # skips InSAR processing (needs a 'merged' directory)
 
-  [--startinsarmaps]     skips pysar  processing (needs a PYSAR directory)
+  [--startinsarmaps]     # skips pysar  processing (needs a PYSAR directory)
 
-  --startjobstats      skips insarmaps processing (summarizes job statistics)
+  [--startjobstats]      # skips insarmaps processing (summarizes job statistics)
 
-  --stopsara           stops after ssara
+  [--stopsara]           # stops after ssara
 
-  --stopmakerun        stops after making run files
+  [--stopmakerun]        # stops after making run files
 
-  --stopprocess        stops after process
+  [--stopprocess]        # stops after process
 
-  --stoppysar          stops after time series analysis
+  [--stoppysar]          # stops after time series analysis
 
-  --stopinsarmaps      stops after insarmaps upload
+  [--stopinsarmaps]      # stops after insarmaps upload
 
-  --startssara         [default]
+  [--startssara]         # [default]
 
 
-  --insarmaps          append after other options to upload to insarmaps.miami.edu
+  [--insarmaps]          # append after other options to upload to insarmaps.miami.edu
 
-  --bsub               submits job using bsub (and send email when done)
+  [--bsub]               # submits job using bsub (and send email when done)
 
-  --nomail             suppress emailing imagefiles of results (default is emailing)
+  [--nomail]             # suppress emailing imagefiles of results (default is emailing)
 
-  --restart            removes project directory before starting download
+  [--restart]            # removes project directory before starting download
 
   You can separately run processing step and execute run files by:
 
