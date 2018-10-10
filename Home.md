@@ -68,7 +68,7 @@ for item in run_file_list:
             createBatch.pl  
 
 
-### It has been accomplished with following options: (Sara 10/10/2018)
+#### It has been accomplished with following options:         (Sara 10/10/2018)
 
   example:
 
