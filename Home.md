@@ -52,11 +52,11 @@ run_2_process
 
 sentinelStack_rsmas.py $TEMPLATE/AgungSenDT32.template    (create_stack_sentinel_run_files)
    
-   clean_for_process
+        clean_for_process
 
-   sentinelStack
+        sentinelStack
    
-   execute_run_files
+        execute_run_files
 
 run_3_pysar
 
