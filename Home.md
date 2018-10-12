@@ -74,13 +74,21 @@ for item in run_file_list:
             createBatch.pl  
 
 **It should create one or more files similar to this:**
+
 download_ssara_rsmas.py   $SAMPLELSDIR/GalapagosSenDT128.template
+
 downlaod_asfserial_rsmas.py  $SAMPLELSDIR/GalapagosSenDT128.template
+
 dem_rsmas.py  $SAMPLELSDIR/GalapagosSenDT128.template
+
 stacksentinel_rsmas.py  $SAMPLELSDIR/GalapagosSenDT128.template
+
 execute_run_files.py  $SAMPLELSDIR/GalapagosSenDT128.template
+
 pysarApp.py  $SAMPLELSDIR/GalapagosSenDT128.template
+
 ingest_insamaps.py  $SAMPLELSDIR/GalapagosSenDT128.templat
+
 geodmod.py  $SAMPLELSDIR/GalapagosSenDT128.template
 
 #### It has been accomplished with following options:         (Sara 10/10/2018)
