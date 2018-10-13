@@ -30,6 +30,7 @@
 - proper emailing of results:  start with email_insarmaps_results) (use python mail module?) 
 
 **Others:**
+- move everything from SVN to GitHub 
 - compile old code using Conda-installed libs
 - dockerize everything
 - Google-Earth time-series file from pysar.
