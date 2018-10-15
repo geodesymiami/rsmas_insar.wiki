@@ -1,39 +1,17 @@
-**Priority 1:**
-
-- Fixing bugs with run_operations when they come up
-  - Download (Josh)
-  - ISCE: May go away with latest version of ISCE (Falk/Sara
-- Migrate to latest version of ISCE (Falk)
-
-**Priority 2:**
-- Parallelization of Pysar (Josh?)
-- Squeesar code for Sara (Lily)
-- Establish Coding Standards (best practices, GitHub organization, code reviews, documentation,
-  splitting of code into modules) (David)
-
-**Priority 3:**
-- Replace createBatch.pl by createBatch.py (supporting LSF, PBS and later SLURM))(Josh)
-- conda install of PySAR (Lily)
-- get code to run in Korea (PBS) and on Wrangler (SLURM) (Josh and Falk)
-- proper documentation of run_operations.py (finalize logging and parsing of log files, processing times) (Josh)
-- investigate/use wrangler for data products (GEOTIFFS/HDF5) (Kawan)
-- Use components of process_sentinel.py to create process_rsmas.py structure (modularize scripts) (Sara)
-
-**Priority 4:**
-- add generate_template to process_sentinel
-- Optional use of parallel queue on Pegasus plus (modify ceateBatch.py) to avoid sharing of node with others 
-  (using general queue someone else’s to high memory usage my kill the program
-- Make S1* files compatible with QGIS (Kawan?)
-- Get code to work on AWS (who?)
-- `conda install` of ISCE (maybe?)
-- move run_operations to virtual machine
-- proper emailing of results:  start with email_insarmaps_results) (use python mail module?) 
+# Big Ideas:
+- SqueeSAR module for PySAR
+- Run code on different HPC platforms (pegasus, wrangler, AWS), controlled from a RSMAS VM
+- Quick overview over status of system/access to error files
+- Final data products should be available on the Cloud
+- User's should be able to examine intermittent pysar products on Cloud
+- Ability to install/run entire code on a variety of platforms (Mac, Linux, possible windows) when visiting volcano observatories anywhere
 
 **Others:**
-- move everything from SVN to GitHub 
-- compile old code using Conda-installed libs
+- add generate_template to process_sentinel
+- Get code to work on AWS (who?)
+
+**Others:**
 - dockerize everything
-- Google-Earth time-series file from pysar.
 
 Also See Yunjun's ideas at:
 https://sites.google.com/site/rsmasgeodesywiki/people/joshua-zahner
