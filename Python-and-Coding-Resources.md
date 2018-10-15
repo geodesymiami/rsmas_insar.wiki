@@ -1,0 +1,9 @@
+There's a lot of great resources out there that you can go take advantage of today. Here's a short list of resources used inside of the Geodesy Miami team to write good code and think about computing:
+
+### Internal Documents
+1. [https://github.com/2gotgrossman/Notes/blob/master/Writing%20Clean%20Code%20In%20Python.md](Writing Clean Code In Python) - This was a talk given at RSMAS on how to write "Pythonic" code.
+       * Topics covered include: writing reusable and readable code, writing Pythonic code (includes a partial style guide), and how to structure your projects.
+
+2. [https://github.com/2gotgrossman/Notes/blob/master/Code_Review.md](Code Review) - We are experimenting with how to conduct Code Reviews within the Geodesy Miami team. This doc explains what Code Review is and provides a how-to for you to get your code reviewed.
+
+3. [https://github.com/2gotgrossman/Notes/blob/master/A%20Brief%20Overview%20Of%20Computer%20Architectures.md](Computer Architecture and Parallel Programming) - As our work is often highly 
