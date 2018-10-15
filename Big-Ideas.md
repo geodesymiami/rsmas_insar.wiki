@@ -1,4 +1,4 @@
-# Big Ideas:
+# Big Ideas
 - SqueeSAR module for PySAR
 - Run code on different HPC platforms (pegasus, wrangler, AWS), controlled from a RSMAS VM
 - Quick overview over status of system/access to error files
