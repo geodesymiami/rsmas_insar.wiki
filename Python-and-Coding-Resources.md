@@ -19,4 +19,4 @@ As our work is often highly parallelizable. This talk provides some background o
 
 #### 2. [PEP 8 - Official Python Style Conventions](https://www.python.org/dev/peps/pep-0008/)
 
-#### 3. [Git Cheat Sheet ](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf) 
+#### 3. [git cheat sheet ](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf) 
