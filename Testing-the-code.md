@@ -1,11 +1,11 @@
 If you have the full RSMAS setup, just run (without data download):
 
-process_sentinel.py $SAMPLESDIR/unittestGalapagosSenDT128.template --startprocess --remove_project_dir
+process_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --startmakerun --remove_project_dir
 
 As long as you have a $SCRATCHDIR this should (1) run ISCE, (2) run pysar.
 If everything is successful you will have a S1_* file in the GalapagosSenDT128/PYSAR directory
 
 With data download:
 
-process_sentinel.py $SAMPLESDIR/GalapagosSenDT128.template --bsub
+process_rsmas.py $SAMPLESDIR/GalapagosSenDT128.template --bsub
 
