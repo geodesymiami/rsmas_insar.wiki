@@ -1,3 +1,3 @@
 Check your code using:
 
-`pylint --max-line-length=240`
+`pylint --max-line-length=240 *.py`
