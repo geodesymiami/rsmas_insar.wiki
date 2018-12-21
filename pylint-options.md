@@ -1,0 +1,1 @@
+`pylint --max-line-length=240`
