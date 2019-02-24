@@ -70,3 +70,48 @@ Intended use of the `dataset_template.Template()` object is as follows:
 ## File Structure Manipulations
 
 ## Documentation
+All functions, classes, objects, and methods should be thoroughly documented PRIOR to being merged into the master branch. 
+
+Function and method documentation should follow [PEP257](https://www.python.org/dev/peps/pep-0257) documentation format, and include the following information at a **minimum**:
+* What the function or method is doing
+* Why the function of method is needed and where it is/will be used
+* Parameters being passed, including their types
+* The return value of the function if any
+
+Example:
+
+```
+def get_dataset_name(self):
+    """ Provides quick access to the dataset property of the options dictionary.
+        Should be used to quickly access the dataset name when directories require the dataset name
+    """
+    return self.options['dataset']
+```
+
+Class and object documentation should follow the same format as the function and method documentation but also include an intended use section with an example use case of the class/object.
+
+Example:
+
+```
+class Template:
+    """ Template object encapsulates a dictionary of template options.
+
+        Given a dataset.template file, this object creates a dictionary of options keyed on the option name. This
+        will allow for accessing of various template parameters in constant time (as opposed to O(n) time) and includes
+        a simple, user friendly syntax.
+
+        Use as follows:
+
+            template = Template(file_name)                                  # create a template object
+            options = template.get_options()                                # access the options dictionary
+            dataset = options['dataset']                                    # access a specific option
+            options = template.update_options(default_template_file)        # access a specific option
+
+    """
+    
+    def __init__(self, custom_template_file):
+        """ Initializes Template object with a custom template file.
+        ...
+```
+
+Within classes, objects, functions, and methods, logical blocks of code should include brief comments on their precise functionality, especially in cases where the implementation is non-trivial, or where file handling is taking place (this is especially important for those of us who don't touch the actual data file hierarchy very much and thus aren't as familiar with the file tree).
