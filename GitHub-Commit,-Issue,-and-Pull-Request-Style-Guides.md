@@ -34,6 +34,6 @@ GitHub Issues allows for users to submit problems, errors, or bugs they find wit
 A few other notes when posting new issues:
 * Always assign a user to the issue (even if its yourself)
 * Do NOT reply to issues via email (or if you do, be sure to remove your email footer before sending)
-* Issues should be remain relatively small (ie. `run_operations.py should be rewritten` is too big for one issue)
+* Issue titles should be remain relatively small (ie. `run_operations.py should be rewritten` is too big for one issue)
 
 # Pull Request
