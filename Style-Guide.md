@@ -2,7 +2,21 @@ Note: This is a work in progress. Comments and suggestions can be discussed in [
 
 # RSMAS Style Guide
 
-Unless otherwise stated, we follow [PEP 8 guidelines](https://www.python.org/dev/peps/pep-0008/) and [Google Guidelines](https://github.com/google/styleguide/blob/gh-pages/pyguide.md). We will focus mostly on RSMAS-specific coding guidelines in this doc and therefore will comment less on general Python style. The Google Guidelines are a good prerequisite to reading this doc (and great to learn from!). 
+Unless otherwise stated, we follow [PEP 8 guidelines](https://www.python.org/dev/peps/pep-0008/) and [Google Guidelines](https://github.com/google/styleguide/blob/gh-pages/pyguide.md). We will focus mostly on RSMAS-specific coding guidelines in this doc and therefore will comment less on general Python style. The Google Guidelines are a good prerequisite to reading this doc (and great to learn from!).
+
+## General Style Patterns
+
+1. **File name should always have extensions.**
+2. **Use the following string formatting pattern:** `"{} {}”.format(var_0, var_1)` **when building strings.**
+3. **Functions should be iterative by default and avoid using recursion except where absolutely necessary.**
+4. **Import entire modules rather than specific functions from a given module:** `import _process_utilities as putils`
+5. **Do not explicitly** `return None` **unless prematurely exiting a function. Python does it for you.**
+6. **When parsing files for text, add an example to the function documentation of what text is being looked for.**
+7. **Only use try-except blocks when raising Exceptions. Do not use them to handle** `KeyException`**s**
+8. **Do not use** `eval()` **and/or** `sys.exit(0)`
+9. **When returning multiple items from a function, return a** `tuple()` **object rather than a list.**
+10. **Place all** `import` **statements at the top of the file, even if they're only needed in one place.**
+11. **Constant parameters should be declared at the top of the file in all** `UPPERCASE` **.**
 
 ## Naming Practices
 
