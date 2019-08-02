@@ -17,7 +17,7 @@ topsStack.workflow       = auto         # [interferogram / offset / slc / correl
 
 ```
 
-Full list of other ISCE parameters for topStack processing is as follow that needs to be set in the template file:
+Full list of other ISCE parameters for topStack processing is as follow:
 
 ```
 ################################# topsStack Parameters ####################################
