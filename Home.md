@@ -5,3 +5,12 @@ This is a wrapping python package for InSAR time series analysis. The main Core 
 [ISCE](https://github.com/isce-framework/isce2), [MintPy](https://github.com/insarlab/MintPy), [PyAPS](https://github.com/yunjunz/pyaps3), [MiNoPy](https://github.com/geodesymiami/minopy)
 
 Follow the instruction on [Installation Guide](https://github.com/geodesymiami/rsmas_insar) to install the package.
+
+To start working with this package you need to have a template file as the [example](https://github.com/geodesymiami/rsmas_insar/blob/master/samples/unittestGalapagosSenDT128.template). All other available options can be found in [template file](https://github.com/geodesymiami/rsmas_insar/blob/master/minsar/defaults/stack_template.txt). 
+
+For testing, follow the commands in [testing the code](https://github.com/geodesymiami/rsmas_insar/wiki/Testing-the-code).
+
+All the process is started and continues with `process_rsmas.py`. 
+
+
+
