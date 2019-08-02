@@ -14,3 +14,13 @@ sometimes it cannot find the proper dataset based on frame number, then it will 
 ```
 topsStack.boundingBox      = None   # [ '-1 0.15 -91.7 -90.9'] lat_south lat_north lon_west lon_east
 ```
+
+Example:
+```
+download_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template
+download_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --submit  # submit as ajob
+download_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --delta_lat  # value to add to latitude from boundingBox field, default is 0.0
+ 
+```
+
+
