@@ -1,6 +1,7 @@
 Welcome to the rsmas_insar wiki!
 
-This is a wrapping python package for InSAR time series analysis written in University of Miami, Rosenstiel School of Marine and Atmospheric Science, Department of Marine Geology and Geophysics (Geodesy Lab). The main Core is named MINSAR (Miami INterferometric SAR) and it uses following packages and softwares to work with for time series analysis.
+This is a wrapping python package for InSAR time series analysis written in University of Miami, Rosenstiel School of Marine and Atmospheric Science, Department of Marine Geology and Geophysics (Geodesy Lab). 
+The main Core is named MINSAR (Miami INterferometric SAR) and it uses following packages and softwares to work with for time series analysis.
 
 [ISCE](https://github.com/isce-framework/isce2), [MintPy](https://github.com/insarlab/MintPy), [PyAPS](https://github.com/yunjunz/pyaps3), [MiNoPy](https://github.com/geodesymiami/minopy)
 
@@ -14,6 +15,8 @@ All the process is started and continues with `process_rsmas.py`.
 There are several steps included in the process_rsmas.py and the way they can be run individually or at once, is as follows:
 
 ```
+Command line options for steps processing with names are chosen from the following list:
+
 Steps: 
 download:   downloading data
 dem:        downloading DEM
@@ -21,4 +24,20 @@ ifgrams:    processing images from unpacking to generating interferograms
 mintpy:     time series analysis based on smallbaseline method or single master interferograms (MiNoPy)
 insarmaps:  exporting products for insarmaps website
 geocode:    Exporting geocoded products (Amplitudes, Interferograms and Coherences)
+
+In order to use either --start or --step, it is necessary that a
+previous run was done using one of the steps options to process at least
+through the step immediately preceding the starting step of the current run.
+
+example: 
+  process_rsmas.py  <customTemplateFile>             # run with default and custom templates
+  process_rsmas.py  <customTemplateFile>  --submit   # submit as job
+  process_rsmas.py  -h / --help                      # help 
+  process_rsmas.py -H                                # print    default template options
+
+# Run with --start/stop/step options
+  process_rsmas.py GalapagosSenDT128.template --step download         # run the step 'download' only
+  process_rsmas.py GalapagosSenDT128.template --start download        # start from the step 'download' 
+  process_rsmas.py GalapagosSenDT128.template --end  interferogram    # end after step 'interferogram'
+
 ```
