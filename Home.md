@@ -11,6 +11,17 @@ To start working with this package you need to have a template file as the [exam
 For testing, follow the commands in [testing the code](https://github.com/geodesymiami/rsmas_insar/wiki/Testing-the-code).
 
 All the process is started and continues with `process_rsmas.py`. 
+There are several steps included in the process_rsmas.py and the way they can be run individually or at once, is as follows:
+
+`Steps: 
+* download:   downloading data
+* dem:        downloading DEM
+* ifgrams:    processing images from unpacking to generating interferograms
+* mintpy:     time series analysis based on smallbaseline method or single master interferograms (MiNoPy)
+* insarmaps:  exporting products for [insarmaps](http://insarmaps.miami.edu/) website
+* geocode:    Exporting geocoded products (Amplitudes, Interferograms and Coherences)`
+
+
 
 
 
