@@ -14,7 +14,9 @@ All the process is started and continues with `process_rsmas.py`.
 There are several steps included in the process_rsmas.py and the way they can be run individually or at once, is as follows:
 
 `Steps: 
-* download:   downloading data
+* download:   
+***
+downloading data
 * dem:        downloading DEM
 * ifgrams:    processing images from unpacking to generating interferograms
 * mintpy:     time series analysis based on smallbaseline method or single master interferograms (MiNoPy)
