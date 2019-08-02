@@ -55,8 +55,8 @@ Example:
 create_runfiles.py $SAMPLESDIR/unittestGalapagosSenDT128.template
 ```
 
-Now all run files have to be executed one by one sequentially using `execute_runfiles.py`
-
+Now all run files have to be executed one by one sequentially using `execute_runfiles.py`.
+each step can be called separately by giving `start/end` options.
 
 
   
