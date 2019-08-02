@@ -12,4 +12,4 @@ ssaraopt.endDate                      = None         # ending acquisition date [
 
 sometimes it cannot find the proper dataset based on frame number, then it will find based on bounding box of the desired area of processing, given as the option `topsStack.boundingBox` in template:
 
-`topsStack.boundingBox                 = None         # [ '-1 0.15 -91.7 -90.9'] required`
+`topsStack.boundingBox      = None       # [ '-1 0.15 -91.7 -90.9'] lat_south lat_north lon_west lon_east`
