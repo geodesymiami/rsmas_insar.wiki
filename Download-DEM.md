@@ -1,1 +1,8 @@
-This step is using `dem_rsmas.py` script:
+This step is using `dem_rsmas.py` script.
+
+Downloading DEM is based on two options defined as `demMethod` in template file:
+```demMethod         = auto         # [boundingBox, ssara]```
+
+if `boundingBox` is selected, it will download DEM for the area bounded by the coordinates given in template as `topsStack.boundingBox` and it uses the script `dem.py` from ISCE software
+
+if `ssara` is selected, it will download DEM based on ssaraopt.* parameters of template file and it will use the script `ssara_federated_query.py` from (https://github.com/bakerunavco/SSARA)
