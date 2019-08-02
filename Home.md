@@ -38,6 +38,6 @@ example:
 # Run with --start/end/step options
   process_rsmas.py GalapagosSenDT128.template --step download         # run the step 'download' only
   process_rsmas.py GalapagosSenDT128.template --start download        # start from the step 'download' 
-  process_rsmas.py GalapagosSenDT128.template --end  interferogram    # end after step 'interferogram'
+  process_rsmas.py GalapagosSenDT128.template --end  ifgrams          # end after step 'interferogram'
 
 ```
