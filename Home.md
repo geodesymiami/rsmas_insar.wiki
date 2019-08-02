@@ -7,7 +7,10 @@ The main Core is named MINSAR (Miami INterferometric SAR) and it uses following 
 
 Follow the instruction on [Installation Guide](https://github.com/geodesymiami/rsmas_insar) to install the package.
 
+Currently, the package has modules to work with ISCE and process Sentinel-1 data. From the processing point of view, it supports small baseline and non-linear inversion techniques with single master interferograms. Other options are to be developed in the future.
+
 To start working with this package you need to have a template file as the [example](https://github.com/geodesymiami/rsmas_insar/blob/master/samples/unittestGalapagosSenDT128.template). All other available options can be found in [template file](https://github.com/geodesymiami/rsmas_insar/blob/master/minsar/defaults/stack_template.txt). 
+
 
 For testing, follow the commands in [testing the code](https://github.com/geodesymiami/rsmas_insar/wiki/Testing-the-code).
 
@@ -51,3 +54,8 @@ following pages give example of how to run scripts directly:
 * [Time Series]()
 * [Other products]()
 
+Each step will produce an error (*.e) and output (*.o) file when submitted as a job. By looking at *.e file one can find the location where an error has happened. if there is no error *.e file will have zero size.
+
+
+
+ 
