@@ -1,5 +1,13 @@
+**Useful tips**
+* [Working with GitHub: Commits, Issues, and Pull Requests](https://github.com/geodesymiami/rsmas_insar/wiki/Working-with-GitHub:-Commits,-Issues,-and-Pull-Requests)
+* [Testing the code](https://github.com/geodesymiami/rsmas_insar/wiki/Testing-the-code)
+* [Style Guide](https://github.com/geodesymiami/rsmas_insar/wiki/Style-Guide)
+* [Python and Coding Resources](https://github.com/geodesymiami/rsmas_insar/wiki/Python-and-Coding-Resources)
+* [Big Ideas](https://github.com/geodesymiami/rsmas_insar/wiki/Big-Ideas)
+* [Tips](https://github.com/geodesymiami/rsmas_insar/wiki/Tips)
+
 **Software Design**
-* Welcome
+* [Home](https://github.com/geodesymiami/rsmas_insar/wiki)
 * How to Start
 * Download data
 * Download DEM
