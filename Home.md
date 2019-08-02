@@ -39,9 +39,9 @@ example:
   process_rsmas.py -H                                # print    default template options
 
 # Run with --start/stop/step options
-  process_rsmas.py GalapagosSenDT128.template --step download         # run the step 'download' only
+  process_rsmas.py GalapagosSenDT128.template --step  download        # run the step 'download' only
   process_rsmas.py GalapagosSenDT128.template --start download        # start from the step 'download' 
-  process_rsmas.py GalapagosSenDT128.template --stop  ifgrams          # end after step 'interferogram'
+  process_rsmas.py GalapagosSenDT128.template --stop  ifgrams         # end after step 'interferogram'
 
 ```
 
