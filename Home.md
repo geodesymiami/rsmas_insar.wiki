@@ -22,6 +22,3 @@ There are several steps included in the process_rsmas.py and the way they can be
 * geocode:    Exporting geocoded products (Amplitudes, Interferograms and Coherences)`
 
 
-
-
-
