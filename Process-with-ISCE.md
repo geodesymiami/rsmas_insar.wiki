@@ -48,7 +48,11 @@ topsStack.stopDate                 = auto         # [YYYYMMDD]. auto for end dat
 topsStack.useGPU                   = auto         # Allow App to use GPU when available [default: False]
 ```
 
+After setting proper values to the parameters in the template file, by running `create_runfiles.py`, the corresponding run files based on the selected workflow will be created in the folder `run_files`
+Example:
+```create_runfiles.py $SAMPLESDIR/unittestGalapagosSenDT128.template```
 
+Now all run files have to be executed one by one sequentially using `execute_runfiles.py`
 
 
 
