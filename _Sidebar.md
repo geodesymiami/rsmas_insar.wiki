@@ -5,6 +5,7 @@
 * [Process with ISCE](https://github.com/geodesymiami/rsmas_insar/wiki/Process-with-ISCE)
 * [Time Series](https://github.com/geodesymiami/rsmas_insar/wiki/Time-Series)
 * [Geocoded products](https://github.com/geodesymiami/rsmas_insar/wiki/Geocoded-products)
+* [Defaults](https://github.com/geodesymiami/rsmas_insar/wiki/Defaults)
 
 **Useful tips**
 * [Testing the code](https://github.com/geodesymiami/rsmas_insar/wiki/Testing-the-code)
