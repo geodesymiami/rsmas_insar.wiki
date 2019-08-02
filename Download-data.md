@@ -18,9 +18,11 @@ topsStack.boundingBox      = None   # [ '-1 0.15 -91.7 -90.9'] lat_south lat_nor
 Example:
 ```
 download_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template
+
 # submit as a job:
 download_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --submit
-# value to add to latitude from boundingBox field, default is 0.0 :       
+
+# Add a value of 0.1 to latitude from boundingBox field:       
 download_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --delta_lat 0.1  
  
 ```
