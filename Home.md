@@ -41,3 +41,13 @@ example:
   process_rsmas.py GalapagosSenDT128.template --end  ifgrams          # end after step 'interferogram'
 
 ```
+
+In case the process has been stopped at any step, it can continue from the same step.
+Someone may want to run a specific step using the corresponding script directly.
+following pages give example of how to run scripts directly:
+* [Download data](https://github.com/geodesymiami/rsmas_insar/wiki/Download-data)
+* [Download DEM]()
+* [Process with ISCE]()
+* [Time Series]()
+* [Other products]()
+
