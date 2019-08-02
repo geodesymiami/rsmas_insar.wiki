@@ -1,6 +1,5 @@
 **Software Design**
 * [Home](https://github.com/geodesymiami/rsmas_insar/wiki)
-* How to Start
 * Download data
 * Download DEM
 * Process with ISCE
