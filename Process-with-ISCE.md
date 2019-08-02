@@ -58,5 +58,11 @@ create_runfiles.py $SAMPLESDIR/unittestGalapagosSenDT128.template
 Now all run files have to be executed one by one sequentially using `execute_runfiles.py`.
 each step can be called separately by giving `start/end` options.
 
+Example:
+```
+execute_runfiles.py $SAMPLESDIR/unittestGalapagosSenDT128.template      # will execute all run files one by one
+execute_runfiles.py $SAMPLESDIR/unittestGalapagosSenDT128.template  --submit    # submits the script as a job
+execute_runfiles.py $SAMPLESDIR/unittestGalapagosSenDT128.template  --start 1 --stop 10    # will execute all steps from run_1_* to run_10_*
+```
 
   
