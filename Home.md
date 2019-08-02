@@ -19,6 +19,6 @@ download:   downloading data
 dem:        downloading DEM
 ifgrams:    processing images from unpacking to generating interferograms
 mintpy:     time series analysis based on smallbaseline method or single master interferograms (MiNoPy)
-insarmaps:  exporting products for [insarmaps](http://insarmaps.miami.edu/) website
+insarmaps:  exporting products for insarmaps website
 geocode:    Exporting geocoded products (Amplitudes, Interferograms and Coherences)
 ```
