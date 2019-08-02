@@ -7,7 +7,8 @@ ssaraopt.platform                     = None         # platform name [SENTINEL-1
 ssaraopt.relativeOrbit                = None         # relative orbit number
 ssaraopt.frame                        = None         # frame number
 ssaraopt.startDate                    = None         # starting acquisition date [YYYYMMDD]
-ssaraopt.endDate                      = None         # ending acquisition date [YYYYMMDD]```
+ssaraopt.endDate                      = None         # ending acquisition date [YYYYMMDD]
+```
 
 sometimes it cannot find the proper dataset based on frame number, then it will find based on bounding box of the are given as the option `topsStack.boundingBox` in template:
 
