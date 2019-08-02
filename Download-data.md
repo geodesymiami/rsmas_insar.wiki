@@ -1,4 +1,4 @@
-This step is using `download_rsmas.py` script:
+This step is using `download_rsmas.py` script.
 
 It will download data based on the parameters given in template as `ssaraopt`:
 
