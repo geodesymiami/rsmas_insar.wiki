@@ -1,5 +1,7 @@
 Time series analysis in MinSAR supports two techniques. 
+
 1. 
+
 One is based on small baseline which is completely done by [MintPy](https://github.com/insarlab/MintPy) software and it starts with unwrapped interferograms. To proceed with this technique, the ISCE work flow must have been `interferogram` and `processingMethod` should be `smallbaseline` in the template file.
 ```
 processingMethod         = smallbaseline
