@@ -4,6 +4,7 @@
 * [Download DEM](https://github.com/geodesymiami/rsmas_insar/wiki/Download-DEM)
 * [Process with ISCE](https://github.com/geodesymiami/rsmas_insar/wiki/Process-with-ISCE)
 * [Time Series](https://github.com/geodesymiami/rsmas_insar/wiki/Time-Series)
+* [Insarmaps](https://github.com/geodesymiami/rsmas_insar/wiki/Insarmaps)
 * [Geocoded products](https://github.com/geodesymiami/rsmas_insar/wiki/Geocoded-products)
 * [Defaults](https://github.com/geodesymiami/rsmas_insar/wiki/Defaults)
 
