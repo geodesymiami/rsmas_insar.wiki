@@ -8,6 +8,7 @@
 * [Geocoded products](https://github.com/geodesymiami/rsmas_insar/wiki/Geocoded-products)
 * [Defaults](https://github.com/geodesymiami/rsmas_insar/wiki/Defaults)
 * [Testing the code](https://github.com/geodesymiami/rsmas_insar/wiki/Testing-the-code)
+* [Developing](https://github.com/geodesymiami/rsmas_insar/wiki/Developing)
 
 **Useful tips**
 * [Working with GitHub: Commits, Issues, and Pull Requests](https://github.com/geodesymiami/rsmas_insar/wiki/Working-with-GitHub:-Commits,-Issues,-and-Pull-Requests)
