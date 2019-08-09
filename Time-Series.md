@@ -11,6 +11,8 @@ Example:
 ```
 smallbaseline_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template
 smallbaseline_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template --submit  # submit as a job
+smallbaseline_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template --email  # email the results
+
 ```
 
 2- The second technique is non-linear phase inversion which is using [MiNoPy](https://github.com/geodesymiami/minopy) package for the inversion and MintPy software for the time series corrections and it is based on coregistered SLCs. To proceed with this technique, the ISCE work flow must have been `slc` and `processingMethod` should be `minopy` in the template file.
@@ -23,6 +25,8 @@ Example:
 ```
 minopy_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template
 minopy_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template --submit  # submit as a job
+minopy_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template --email  # email the results
+
 ```
 
 
