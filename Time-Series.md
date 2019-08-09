@@ -25,8 +25,6 @@ Example:
 ```
 minopy_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template
 minopy_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template --submit  # submit as a job
-minopy_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template --email  # email the results
 
 ```
-
-
+please refer to https://github.com/geodesymiami/minopy/wiki for more information on how to use MiNoPy and it's functions
