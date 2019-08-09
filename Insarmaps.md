@@ -3,4 +3,6 @@ This step uses the script `ingest_insarmaps.py`. it will export the time series 
 Example:
 ```
 ingest_insarmaps.py $SAMPLESDIR/unittestGalapagosSenDT128.template 
+ingest_insarmaps.py $SAMPLESDIR/unittestGalapagosSenDT128.template --email  # send an email of the uploaded result to user
+
 ```
