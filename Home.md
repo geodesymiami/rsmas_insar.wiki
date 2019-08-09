@@ -50,7 +50,7 @@ Someone may want to run a specific step using the corresponding script directly.
 following pages give example of how to run scripts directly:
 * [Download data](https://github.com/geodesymiami/rsmas_insar/wiki/Download-data)
 * [Download DEM](https://github.com/geodesymiami/rsmas_insar/wiki/Download-DEM)
-* [Process with ISCE](https://github.com/geodesymiami/rsmas_insar/wiki/Process-with-ISCE)
+* [Process raw data](https://github.com/geodesymiami/rsmas_insar/wiki/Process-raw-data)
 * [Time Series](https://github.com/geodesymiami/rsmas_insar/wiki/Time-Series)
 * [Insarmaps](https://github.com/geodesymiami/rsmas_insar/wiki/Insarmaps)
 * [Geocoded products](https://github.com/geodesymiami/rsmas_insar/wiki/Geocoded-products)
