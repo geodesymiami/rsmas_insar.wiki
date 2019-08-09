@@ -4,19 +4,6 @@ This step is using two script, one to create run files and one to execute them:
 run files are the steps to be done by ISCE (or any software in the future versions). They are from unpacking the data set up to interferograms or coregistered SLCs. There are different workflows in ISCE to process the data which mainly use two of them: `interferogram` and `SLC`
 For a full description of ISCE workflows refer to (https://github.com/isce-framework/isce2/tree/master/contrib/stack/topsStack)
 
-In MinSAR, there are two methods to process times series: 
-1. Small Baseline (Linear inversion using multi master interferograms)  
-    * for this method the selected workflow of ISCE should be `interferogram`  
-2. MiNoPy (Non-Linear phase inversion using single master interferograms)
-    * for this method the selected workflow of ISCE should be `slc`
-
-The corresponding options has to be set in the template file as follow:
-```
-processingMethod         = auto         # [smallbaseline, minopy] auto for smallbaseline
-topsStack.workflow       = auto         # [interferogram / offset / slc / correlation] auto for interferogram
-
-```
-
 Full list of other ISCE parameters for topStack processing is as follow:
 
 ```
