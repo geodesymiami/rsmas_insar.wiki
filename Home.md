@@ -54,7 +54,6 @@ following pages give example of how to run scripts directly:
 * [Time Series](https://github.com/geodesymiami/rsmas_insar/wiki/Time-Series)
 * [Insarmaps](https://github.com/geodesymiami/rsmas_insar/wiki/Insarmaps)
 * [Geocoded products](https://github.com/geodesymiami/rsmas_insar/wiki/Geocoded-products)
-* [Defaults](https://github.com/geodesymiami/rsmas_insar/wiki/Defaults)
 
 
 Each step will produce an error (*.e) and output (*.o) file when submitted as a job. By looking at *.e file one can find the location where an error has happened. if there is no error *.e file will have zero size.
