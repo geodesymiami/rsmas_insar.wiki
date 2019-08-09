@@ -5,6 +5,12 @@ The main Core is named MINSAR (Miami INterferometric SAR) and it uses following 
 
 [ISCE](https://github.com/isce-framework/isce2), [MintPy](https://github.com/insarlab/MintPy), [PyAPS](https://github.com/yunjunz/pyaps3), [MiNoPy](https://github.com/geodesymiami/minopy)
 
+
+Main Developers are Sara Mirzaee and prof. Falk Amelung with contributions of many University of Miami graduate and undergraduate students.
+
+***
+
+
 Follow the instruction on [Installation Guide](https://github.com/geodesymiami/rsmas_insar) to install the package.
 
 Currently, the package has modules to work with ISCE and process Sentinel-1 data. From the processing point of view, it supports small baseline and non-linear inversion techniques with single master interferograms. Other options are to be developed in the future.
