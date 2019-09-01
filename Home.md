@@ -1,7 +1,7 @@
 Welcome to the rsmas_insar wiki!
 
-This is a wrapping python package for InSAR time series analysis written at the University of Miami, Rosenstiel School of Marine and Atmospheric Science, Department of Marine Geology and Geophysics (Geodesy Lab). 
-The main core is named MINSAR (Miami INterferometric SAR) and it uses following packages and softwares to work with for time series analysis.
+This is a python package for InSAR time series analysis written at the University of Miami, Rosenstiel School of Marine and Atmospheric Science, Department of Marine Geology and Geophysics (Geodesy Lab). 
+The main core is named MINSAR (Miami INterferometric SAR). It uses the following packages for InSAR processing and time series analysis.
 
 [ISCE](https://github.com/isce-framework/isce2), [MintPy](https://github.com/insarlab/MintPy), [PyAPS](https://github.com/yunjunz/pyaps3), [MiNoPy](https://github.com/geodesymiami/minopy)
 
@@ -9,9 +9,6 @@ The main core is named MINSAR (Miami INterferometric SAR) and it uses following 
 The main Developers are Sara Mirzaee and Falk Amelung with contributions of many University of Miami graduate and undergraduate students.
 
 ***
-
-
-Follow the instruction on [Installation Guide](https://github.com/geodesymiami/rsmas_insar) to install the package.
 
 Currently, the package has modules to work with ISCE and process Sentinel-1 data. From the processing point of view, it supports small baseline and non-linear inversion techniques with single master interferograms. Other options are to be developed in the future.
 
@@ -51,9 +48,20 @@ example:
 
 ```
 
-In case the process has been stopped at any step, it can continue from the same step.
-Someone may want to run a specific step using the corresponding script directly.
-following pages give example of how to run scripts directly:
+In case the process has been stopped at any step, it can continue from the same step. If you invoke `process_rsmas.py`, the following scripts are run:
+
+```
+download_rsmas.py $SAMPLESDIR/GalapagosSenDT128.template
+dem_rsmas.py $SAMPLESDIR/GalapagosSenDT128.template
+create_runfiles.py $SAMPLESDIR/GalapagosSenDT128.template
+execute_runfiles.py $SAMPLESDIR/GalapagosSenDT128.template
+smallbaseline_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template
+minopy_wrapper.py $SAMPLESDIR/unittestGalapagosSenDT128.template
+ingest_insarmaps.py $SAMPLESDIR/unittestGalapagosSenDT128.template
+export_ortho_geo.py $SAMPLESDIR/unittestGalapagosSenDT128.template
+```
+
+All scripts can be submitted to a scheduler using the --submit option. The following pages give example of how to run scripts directly:
 * [Download data](https://github.com/geodesymiami/rsmas_insar/wiki/Download-data)
 * [Download DEM](https://github.com/geodesymiami/rsmas_insar/wiki/Download-DEM)
 * [Process raw data](https://github.com/geodesymiami/rsmas_insar/wiki/Process-raw-data)
