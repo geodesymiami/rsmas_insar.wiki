@@ -1,0 +1,1 @@
+* On pegasus download_rsmas.py works only in SCRATCHDIR. This is because it does an ssh into DOWNLOADHOST. When it sources s.bgood the $SCRATCHDIR environment variable is re-initialized and SCRATCHDIR information such as TESTBENCH3 is lost.
