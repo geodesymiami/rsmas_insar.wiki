@@ -34,6 +34,19 @@ Unless otherwise stated, we follow [PEP 8 guidelines](https://www.python.org/dev
 
 As you can see, use_underscores_to_separate_words_in_most_cases. Function names, variable names, and filenames should be descriptive and avoid abbreviating. In particular, do not use abbreviations that are ambiguous or unfamiliar to readers outside your project, and do not abbreviate by deleting letters within a word.
 
+As a consequence, we should observe the following:
+```
+NO:   dest='startStep', 
+YES:  dest='start_step'
+
+NO:   '--remove_project_dir', dest='remove_project_dir',
+YES:  '--removeProjectDir', dest='remove_project_dir'
+
+NO:   self.customTemplateFile = inps.customTemplateFile
+YES:  self.custom_template_file = inps.custom_template_file
+```
+
+
 ## Use of the `subprocess` and `os` Module
 
 ## Parsing of Command Line Arguments
