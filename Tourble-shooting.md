@@ -23,7 +23,6 @@ ImportError: libhdf5.so.101: cannot open shared object file: No such file or dir
 I  uninstalled h5py and reinstalled h5py using conda, but the error was still there. Could you please tell me how to fix the problem?
  
 **Solution:**
-
 Hi Chou,
 I never saw this. You may have something else in your Conda environment which causes conflicts. I see that you are installing in an area different than suggested in our setup.
 Falk 
