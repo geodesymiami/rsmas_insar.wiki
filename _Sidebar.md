@@ -11,6 +11,8 @@
 * [Testing the code](https://github.com/geodesymiami/rsmas_insar/wiki/Testing-the-code)
 * [Developing](https://github.com/geodesymiami/rsmas_insar/wiki/Developing)
 * [Known issues](https://github.com/geodesymiami/rsmas_insar/wiki/Known-issues)
+* [Trouble shooting](https://github.com/geodesymiami/rsmas_insar/wiki/Tourbleshooting)
+
 
 **Useful tips**
 * [Working with GitHub: Commits, Issues, and Pull Requests](https://github.com/geodesymiami/rsmas_insar/wiki/Working-with-GitHub:-Commits,-Issues,-and-Pull-Requests)
