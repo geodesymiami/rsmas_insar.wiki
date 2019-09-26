@@ -29,13 +29,10 @@ Falk
 
 
  * ## Error:  No acquisition forfills the temporal range and bbox requirement.
-
-
- 
-Hi Falk:
  
 I started to run process_rsmas.py GuizhouSenDT164.template --step  ifgrams, and met the following problem.
  
+```
 *****************************************
 The overlap region among all dates (based on the preview kml files):
 South   North   East  West 
@@ -51,11 +48,9 @@ dates covering the bbox (0)
 Error:
 No acquisition forfills the temporal range and bbox requirement.
 Skip creating run files ...
- 
+```
 Actually, in GuizhouSenDT164.template, 
  
 topsStack.boundingBox               = '27.12 27.87 103.7 106.0'
- 
-The bbox was covering by all the data.
- 
-**Solution: ** boundingBox is not correct
+  
+**Solution:** boundingBox is not correct
