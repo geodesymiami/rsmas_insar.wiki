@@ -28,44 +28,6 @@ I never saw this. You may have something else in your Conda environment which ca
 Falk 
 
 
-Hi Falk:
- 
-You are right. All my data doesn’t cover my bounding box because I took adjacent data wrongly. After modified bounding box, I met the following problem:
- 
- 
-20190926:082246 * execute_runfiles.py /data3/WORKDIR/GuizhouSenDT164/GuizhouSenDT164.template
-20190926:082246 * job_submission.py /data3/WORKDIR/GuizhouSenDT164/run_files/run_1_unpack_slc_topo_master --memory 4000 --walltime 8:00 --queuename batch --outdir /data3/WORKDIR/GuizhouSenDT164/run_files
-Traceback (most recent call last):
-  File "/home/xiechou/rsmas_insar/minsar/process_rsmas.py", line 269, in <module>
-    main()
-  File "/home/xiechou/rsmas_insar/minsar/process_rsmas.py", line 95, in main
-    objInsar.run(steps=inps.runSteps)
-  File "/home/xiechou/rsmas_insar/minsar/process_rsmas.py", line 247, in run
-    self.run_interferogram()
-  File "/home/xiechou/rsmas_insar/minsar/process_rsmas.py", line 209, in run_interferogram
-    minsar.execute_runfiles.main([self.custom_template_file])
-  File "/home/xiechou/rsmas_insar/minsar/execute_runfiles.py", line 114, in main
-    queue=queuename)
-  File "/home/xiechou/rsmas_insar/minsar/job_submission.py", line 290, in submit_batch_jobs
-    job_files = write_batch_job_files(batch_file, out_dir, memory=memory, walltime=walltime, queue=queue)
-  File "/home/xiechou/rsmas_insar/minsar/job_submission.py", line 216, in write_batch_job_files
-    scheduler, memory, walltime, queue)
-  File "/home/xiechou/rsmas_insar/minsar/job_submission.py", line 185, in write_single_job_file
-    queue)
-  File "/home/xiechou/rsmas_insar/minsar/job_submission.py", line 149, in get_job_file_lines
-    prefix + process_option.format(number_of_nodes, number_of_tasks),
-NameError: name 'number_of_nodes' is not defined
- 
- 
-Could you please tell me how to solve it?
- 
- 
-Best regards
- 
- 
-Chou
- 
-
  * ## Error:  No acquisition forfills the temporal range and bbox requirement.
 
 
@@ -96,4 +58,4 @@ topsStack.boundingBox               = '27.12 27.87 103.7 106.0'
  
 The bbox was covering by all the data.
  
-**Solution: ** bounddingBox ie probably not correct
+**Solution: ** boundingBox is not correct
