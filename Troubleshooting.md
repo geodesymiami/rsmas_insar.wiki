@@ -1,5 +1,18 @@
  This page lists common problems that users accounted and how they were solved:
 
+* ## ERROR starting dem.py subprocess
+``` 
+I met another problem.
+ 
+ 
+  File "/home/xiechou/rsmas_insar/minsar/dem_rsmas.py", line 98, in main
+    raise Exception('ERROR starting dem.py subprocess')   # FA 8/19: I don't think this happens, errors are is output
+Exception: ERROR starting dem.py subprocess
+```   
+ 
+**Solution:** You need to use demMethod=ssara if there are ocean tiles.  
+ 
+
 * ## DEM download problem
  
 I met a problem:   
@@ -8,7 +21,7 @@ File "/home/xiechou/rsmas_insar/minsar/dem_rsmas.py", line 98, in main
 Exception: ERROR starting dem.py subprocess
 
 **Solution:**
-Was caused by bad Internet connections.  Solved by keeping a local copy of the DEM.
+Problem was caused by bad Internet connections.  Solved by keeping a local copy of the DEM.
 
 * ## h5py problem about rsmas_insar
  
