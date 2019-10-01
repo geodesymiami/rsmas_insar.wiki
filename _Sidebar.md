@@ -12,7 +12,7 @@
 * [Developing](https://github.com/geodesymiami/rsmas_insar/wiki/Developing)
 * [Known issues](https://github.com/geodesymiami/rsmas_insar/wiki/Known-issues)
 * [Trouble shooting](https://github.com/geodesymiami/rsmas_insar/wiki/Troubleshooting)
-* [Job submission Trouble shooting](https://github.com/geodesymiami/rsmas_insar/wiki/JobSubmissionTroubleShooting)
+* [Job submission trouble shooting](https://github.com/geodesymiami/rsmas_insar/wiki/JobSubmissionTroubleShooting)
 
 **Useful tips**
 * [Working with GitHub: Commits, Issues, and Pull Requests](https://github.com/geodesymiami/rsmas_insar/wiki/Working-with-GitHub:-Commits,-Issues,-and-Pull-Requests)
