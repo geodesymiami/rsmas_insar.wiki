@@ -67,3 +67,6 @@ Actually, in GuizhouSenDT164.template,
 topsStack.boundingBox               = '27.12 27.87 103.7 106.0'
   
 **Solution:** boundingBox is not correct
+
+* ##  [Automatic Download tests](https://github.com/geodesymiami/rsmas_insar/wiki/AutomaticDownload/)
+
