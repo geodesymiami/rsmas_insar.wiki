@@ -17,7 +17,7 @@ Another test file (three datasets) is :
 run_operations.py --sheet_id 1BpDrNFG7Kqh42_PdK3gv9Jv0LxZFujAqL_uF5fC5hyQ
 ```
 
-
+We run it under LSF using the following jobfile. Alternatively it could be run daily using a cronjob, but some HPC systems don't support cron.
 
 ```
 #! /bin/tcsh
