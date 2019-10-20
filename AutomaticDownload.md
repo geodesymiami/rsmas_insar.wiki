@@ -17,3 +17,25 @@ Another test file (three datasets) is :
 run_operations.py --sheet_id 1BpDrNFG7Kqh42_PdK3gv9Jv0LxZFujAqL_uF5fC5hyQ
 ```
 
+
+
+```
+#! /bin/tcsh
+#BSUB -J run_operations
+#BSUB -N -u jaz101@rsmas.miami.edu
+#BSUB -o /nethome/famelung/insarlab/OPERATIONS/LOGS/JOB_SUBMISSION_LOGS/z_autorun_deqing_%J.o
+#BSUB -e /nethome/famelung/insarlab/OPERATIONS/LOGS/JOB_SUBMISSION_LOGS/z_autorun_deqing_%J.e
+#BSUB -n 1
+#BSUB -P insarlab
+#BSUB -q general
+#BSUB -b 16:10
+
+s.bgood
+#nohup run_operations.py --sheet_id 1BpDrNFG7Kqh42_PdK3gv9Jv0LxZFujAqL_uF5fC5hyQ &
+nohup run_operations.py --startssara --stopssara  --sheet_id 1BOwq9k6B4JdfSx09uylEiL9ex3KK_UQ2uZMp34Cc00w &
+
+sleep 120
+
+bsub < $OPERATIONS/run_operations_LSF.job
+
+```
