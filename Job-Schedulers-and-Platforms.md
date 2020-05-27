@@ -23,7 +23,7 @@ process_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --start dem
 (without `--submit` option)
 
 **Don't run on login node!!**  
-If you do, your login will be disabled (you token does not work). So you need to run `smallbaseline_wrapper.py file.template --submit` or you start an interactive node using the alias `idev or `idevdev` and then run `smallbaselineApp.py`.
+If you do, your login will be disabled (you token does not work). One the head node you need to run `smallbaseline_wrapper.py file.template --submit` or you start an interactive node using the alias `idev or `idevdev` and then run `smallbaselineApp.py`.
 
 ### Pegasus
 On pegasus we used to submit process_rsmas.py to a compute node (`--submit` submits using `bsub`). This occupies one job just for job submission. This is OK for shared single-core queues but not for systems without single-core queue such as Stampede2. Furthermore, many systems don't allow to submit jobs from a job. For now run:
