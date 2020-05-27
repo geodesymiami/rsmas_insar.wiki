@@ -1,6 +1,6 @@
 **Software Design**
 * [Home](https://github.com/geodesymiami/rsmas_insar/wiki)
-* [Platforms, job schedulers and testing](https://github.com/geodesymiami/rsmas_insar/wiki/Platforms-Jobschedulers)
+* [Platforms, job schedulers and testing](https://github.com/geodesymiami/rsmas_insar/wiki/Job-Schedulers-and-Platforms)
 * [Download data](https://github.com/geodesymiami/rsmas_insar/wiki/Download-data)
 * [Download DEM](https://github.com/geodesymiami/rsmas_insar/wiki/Download-DEM)
 * [Process raw data](https://github.com/geodesymiami/rsmas_insar/wiki/Process-raw-data)
