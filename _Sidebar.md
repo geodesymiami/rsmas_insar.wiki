@@ -1,6 +1,6 @@
 **Software Design**
 * [Home](https://github.com/geodesymiami/rsmas_insar/wiki)
-* [Platforms and job schedulers](https://github.com/geodesymiami/rsmas_insar/wiki/Platforms-Jobschedulers)
+* [Platforms, job schedulers and testing](https://github.com/geodesymiami/rsmas_insar/wiki/Platforms-Jobschedulers)
 * [Download data](https://github.com/geodesymiami/rsmas_insar/wiki/Download-data)
 * [Download DEM](https://github.com/geodesymiami/rsmas_insar/wiki/Download-DEM)
 * [Process raw data](https://github.com/geodesymiami/rsmas_insar/wiki/Process-raw-data)
@@ -9,7 +9,6 @@
 * [Geocoded products](https://github.com/geodesymiami/rsmas_insar/wiki/Geocoded-products)
 * [Defaults](https://github.com/geodesymiami/rsmas_insar/wiki/Defaults)
 * [Standard processing parameters](https://github.com/geodesymiami/rsmas_insar/wiki/Standard-processing-parameters)
-* [Testing the code](https://github.com/geodesymiami/rsmas_insar/wiki/Testing-the-code)
 * [Developing](https://github.com/geodesymiami/rsmas_insar/wiki/Developing)
 * [Known issues](https://github.com/geodesymiami/rsmas_insar/wiki/Known-issues)
 * [Trouble shooting](https://github.com/geodesymiami/rsmas_insar/wiki/Troubleshooting)
