@@ -22,6 +22,16 @@ process_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --start dem
 ```
 (without `--submit` option)
 
+#### Share SCRATCHDIR
+Set permissions to make SCRATCHDIR writable and WORK readable for group members:
+
+```
+chmod u=rwx,g=rwx,o=r -R $SCRATCHDIR
+chmod u=rwx,g=rx,o=r -R $STOCKYARD
+```
+
+Add to your .bashrc  `umask 027`. For more information visit [this page](https://portal.tacc.utexas.edu/tutorials/sharing-project-files) of Stampede User Guide. 
+
 **Don't run on login node!!**  
 If you do, your login will be disabled (you token will stop working). On the head node you need to run `smallbaseline_wrapper.py file.template --submit`. Else start an interactive node using the alias `idev or `idevdev` and then run `smallbaselineApp.py`.
 
