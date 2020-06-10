@@ -26,8 +26,8 @@ process_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --start dem
 Set permissions to make SCRATCHDIR writable and WORK readable for group members:
 
 ```
-chmod u=rwx,g=rwx,o=r -R $SCRATCHDIR
-chmod u=rwx,g=rx,o=r -R $STOCKYARD
+chmod u=rwx,g=rwx,o=rwx -R $SCRATCHDIR
+chmod u=rwx,g=rx,o=rx -R $STOCKYARD
 ```
 
 Check your group using `groups` `G-820134 G-820609`. Add to your .bashrc  `umask 027`. For more information visit [this page](https://portal.tacc.utexas.edu/tutorials/sharing-project-files#displaypermissions) of Stampede User Guide. 
