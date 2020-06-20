@@ -44,7 +44,8 @@ stripmapStack.textCmd                     = auto         # [eg: source ~/.bashrc
 stripmapStack.useGPU                      = auto         # Allow App to use GPU when available [default: False]
 ```
 
-Troubleshooting:
+##**Troubleshooting:**
+
 If you have a problem with multilooking at first step, edit the following line in '$ISCE_STACK/stripmap/topo.py' as suggested:
 ```
 line 528: runMultilook(in_dir=info.outdir, out_dir=out_dir, alks=inps.alks, rlks=inps.rlks, method='isce')
