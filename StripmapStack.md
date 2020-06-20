@@ -3,8 +3,9 @@ To start you need to specify a parameter 'acquisition_mode' in your template fil
 
 
 Also stripmap options are different from tops and you need to give the parameters as below: 
-(The full list of template options can be seen with this command: process_rsmas.py -H)
+(The full list of template options can be seen with this command: `process_rsmas.py -H`)
 
+```
 stripmapStack.slcDir                      = auto         # [SLCs dir]
 stripmapStack.workingDir                  = auto         # [/projects/scratch/insarlab/$USER/projname]
 stripmapStack.demDir                      = auto         # [DEM file dir]
@@ -31,5 +32,5 @@ stripmapStack.zerodop                     = auto         # [True, False] Use zer
 stripmapStack.nofocus                     = auto         # [True, False] If input data is already focused to SLCs - Default : do focus (False)
 stripmapStack.textCmd                     = auto         # [eg: source ~/.bashrc]
 stripmapStack.useGPU                      = auto         # Allow App to use GPU when available [default: False]
-
+```
 
