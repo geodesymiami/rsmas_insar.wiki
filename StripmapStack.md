@@ -1,8 +1,18 @@
-The software now supports stripmapStack of ISCE and it has been tested for CSK, ALOS-2 and TSX data
-To start you need to specify a parameter 'acquisition_mode' in your template file to use stripmap modules:
+The software now supports stripmapStack of ISCE and it has been tested for CSK, ALOS-2 and TSX data.
+To get started, you need to specify the parameter 'acquisition_mode' in your template file to use stripmap modules:
+```
+acquisition_mode                      = auto         # [tops, stripmap] auto for tops
+```
+Also you can specify a direction for the zip files to be downloaded to. Default is set to 'RAW_data'.
+If your data includes multiple frames, make sure to set 'multiple_raw_frame' to True.
 
+```
+raw_image_dir                         = None         # if input data is raw images (for stripmap data)
+multiple_raw_frame                    = auto         # [True, False] auto for False (for stripmap data)
+```
 
 Also stripmap options are different from tops and you need to give the parameters as below: 
+
 (The full list of template options can be seen with this command: `process_rsmas.py -H`)
 
 ```
@@ -34,3 +44,8 @@ stripmapStack.textCmd                     = auto         # [eg: source ~/.bashrc
 stripmapStack.useGPU                      = auto         # Allow App to use GPU when available [default: False]
 ```
 
+Troubleshooting:
+If you have a problem with multilooking at first step, edit the following line in '$ISCE_STACK/stripmap/topo.py' as suggested:
+```
+line 528: runMultilook(in_dir=info.outdir, out_dir=out_dir, alks=inps.alks, rlks=inps.rlks, method='isce')
+```
