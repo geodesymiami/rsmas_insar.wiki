@@ -7,6 +7,7 @@
 * [Time Series](https://github.com/geodesymiami/rsmas_insar/wiki/Time-Series)
 * [Insarmaps](https://github.com/geodesymiami/rsmas_insar/wiki/Insarmaps)
 * [Geocoded products](https://github.com/geodesymiami/rsmas_insar/wiki/Geocoded-products)
+* [stripmapStack](https://github.com/geodesymiami/rsmas_insar/wiki/StripmapStack)
 * [Defaults](https://github.com/geodesymiami/rsmas_insar/wiki/Defaults)
 * [Standard processing parameters](https://github.com/geodesymiami/rsmas_insar/wiki/Standard-processing-parameters)
 * [Developing](https://github.com/geodesymiami/rsmas_insar/wiki/Developing)
