@@ -37,6 +37,16 @@ job_submission_scheme         = auto       # defaults = launcher_multiTask_singl
 
 Default parameters for each queue can be found in `minsar/defaults/queues.cfg`
 
+
+You can reserve a node by: 
+`idev -p <queue name> -N <number of nodes> -m <requested time>`
+
+and run process_rsmas.py from there.
+
+In SLURM systems check the limits of queues by:
+`qlimits`
+
+
 ### Stampede2
 On Stampede2 process_rsmas.py runs on the head node and submits the jobs using `sbatch`. You can logout from your shell using the `tmux` utility (`ctrl b d` to detach and `tmux a` or `tmux a -t 0` to re-attach), or use `at` to submit a job at a desired time  (for default job submission scheme: check process_rsmas.py -H).
 
