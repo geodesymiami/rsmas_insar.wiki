@@ -19,6 +19,7 @@ following is the part you need to edit/add in your template (check `process_rsma
 # deqing_server --> default = batch
 QUEUENAME                     = auto       # defaults based on the above systems
 WALLTIME_FACTOR               = auto       # default = 1  this factor multiplies by the defaults values of wall_time
+
 # if you are not using one of the above systems, you need to set up the following options as well
 JOB_CPUS_PER_NODE             = auto       # defaults based on the above systems
 THREADS_PER_CORE              = auto       # defaults based on the above systems
