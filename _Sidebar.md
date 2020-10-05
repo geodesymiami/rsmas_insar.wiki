@@ -20,4 +20,4 @@
 * [Style Guide](https://github.com/geodesymiami/rsmas_insar/wiki/Style-Guide)
 * [Python and Coding Resources](https://github.com/geodesymiami/rsmas_insar/wiki/Python-and-Coding-Resources)
 * [Tips](https://github.com/geodesymiami/rsmas_insar/wiki/Tips)
-* [Temporary: mintpy speed](https://github.com/geodesymiami/rsmas_insar/wiki/MintpySpeed)
+* [Useful help](https://github.com/geodesymiami/rsmas_insar/wiki/Useful-information:)
