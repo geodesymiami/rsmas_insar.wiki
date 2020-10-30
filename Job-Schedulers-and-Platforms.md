@@ -51,7 +51,7 @@ In SLURM systems check the limits of queues by:
 On Stampede2 process_rsmas.py runs on the head node and submits the jobs using `sbatch`. You can logout from your shell using the `tmux` utility (`ctrl b d` to detach and `tmux a` or `tmux a -t 0` to re-attach), or use `at` to submit a job at a desired time  (for default job submission scheme: check process_rsmas.py -H).
 
 ```
-process_rsmas.py $SAMPLESDIR/unittestGalapagosSenDT128.template --start dem
+minsarApp.bash $SAMPLESDIR/unittestGalapagosSenDT128.template --start dem
 ```
 (without `--submit` option)
 
